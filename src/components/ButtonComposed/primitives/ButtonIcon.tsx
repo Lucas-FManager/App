@@ -25,7 +25,7 @@ function ButtonIcon({src, style, hoverFill, fill}: ButtonIconProps) {
     const theme = useTheme();
     const {isHovered, variant, size} = useButtonContext();
 
-    const defaultFill = variant === 'success' || variant === 'danger' ? theme.textLight : theme.buttonIcon;
+    const defaultFill = variant === 'success' ? theme.buttonSuccessText : variant === 'danger' ? theme.textLight : theme.buttonIcon;
     const propsFill = isHovered ? hoverFill : fill;
     return (
         <View style={style}>

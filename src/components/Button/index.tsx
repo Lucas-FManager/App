@@ -366,7 +366,7 @@ function Button({
             primaryText
         );
 
-        const defaultFill = success || danger ? theme.textLight : theme.buttonIcon;
+        const defaultFill = success ? theme.buttonSuccessText : danger ? theme.textLight : theme.buttonIcon;
 
         if (icon || shouldShowRightIcon) {
             return (
@@ -551,7 +551,7 @@ function Button({
                 {renderContent()}
                 {isLoading && (
                     <ActivityIndicator
-                        color={success || danger ? theme.textLight : theme.text}
+                        color={success ? theme.buttonSuccessText : danger ? theme.textLight : theme.text}
                         style={[styles.pAbsolute, styles.l0, styles.r0]}
                         size={extraSmall ? 12 : undefined}
                         reasonAttributes={buttonLoadingReasonAttributes}

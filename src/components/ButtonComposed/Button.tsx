@@ -201,7 +201,7 @@ function Button({
             </ButtonContext.Provider>
             {isLoading && (
                 <ActivityIndicator
-                    color={variant === 'success' || variant === 'danger' ? theme.textLight : theme.text}
+                    color={variant === 'success' ? theme.buttonSuccessText : variant === 'danger' ? theme.textLight : theme.text}
                     style={[styles.pAbsolute, styles.l0, styles.r0]}
                     reasonAttributes={buttonLoadingReasonAttributes}
                 />
